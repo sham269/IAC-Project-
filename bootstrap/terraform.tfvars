@@ -1,0 +1,1 @@
+azurerm-rg-location = "uksouth"
